@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>라이더 어시스트 설명서</title>
+<meta name="claude:search" content="라이더 어시스트 앱을 설치하고 업데이트할 때 어떤 버튼을 누르면 되는지 짧게 알려 주는 휴대폰용 설명서입니다. 큰 설치 버튼과 단계별 한 줄 안내, 실제 화면 캡처가 있습니다. 앱 설치 가이드.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f6f4,#0c1a13);--card:light-dark(#fff,#13261c);--ink:light-dark(#14201a,#eef3ee);--soft:light-dark(#5a6a61,#b3c2b8);--g:#004225;--y:#F5A623;--line:light-dark(#dde5df,#23382c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.7 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+p{margin:0}
+.wrap{max-width:520px;margin:0 auto;padding:0 22px}
+header{background:var(--g);color:#fff;padding:44px 0 40px;text-align:center}
+.logo{width:84px;height:84px;display:block;margin:0 auto 20px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
+h1{font-size:32px;line-height:1.25;margin:0 0 12px;font-weight:900}
+.lead{color:#d6e6db;font-size:18px;margin-bottom:30px}
+.get{display:flex;align-items:center;justify-content:center;min-height:64px;border-radius:18px;background:var(--y);color:#2b1d00;font-weight:900;font-size:21px;text-decoration:none}
+.get:focus-visible{outline:3px solid #fff;outline-offset:4px}
+main.wrap{padding-top:64px;padding-bottom:16px}
+section{margin-bottom:80px}
+section:last-child{margin-bottom:56px}
+h2{font-size:27px;line-height:1.3;margin:0 0 28px;font-weight:900;color:light-dark(var(--g),#9fd8b5);text-align:center}
+ol{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:20px}
+ol>li{counter-increment:s;background:var(--card);border-radius:22px;padding:26px 22px 28px;box-shadow:0 1px 3px rgba(0,0,0,.07);text-align:center}
+ol>li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;margin:0 auto 18px;border-radius:50%;background:var(--g);color:#fff;font-weight:900;font-size:19px}
+.flow{display:flex;flex-direction:column;align-items:center;gap:10px}
+.c{display:inline-flex;align-items:center;justify-content:center;min-height:50px;min-width:180px;max-width:100%;padding:8px 22px;border-radius:14px;background:var(--y);color:#2b1d00;font-weight:900;font-size:20px;line-height:1.3}
+.w{font-size:18px;color:var(--soft);font-weight:700}
+.flow i{font-style:normal;color:var(--soft);font-size:20px;line-height:1}
+img{display:block;width:100%;max-width:320px;height:auto;margin:22px auto 0;border-radius:14px;border:1px solid var(--line)}
+.tip{margin-top:16px;font-size:16px;color:var(--soft);line-height:1.6}
+.ok{margin-top:24px;background:var(--g);color:#fff;border-radius:18px;padding:18px 20px;text-align:center;font-weight:700}
+.note{margin-top:24px;text-align:center;font-size:16px;color:var(--soft)}
+.fix{display:grid;gap:16px}
+.fix>div{background:var(--card);border-radius:20px;padding:22px;text-align:center;scroll-margin-top:20px}
+.tip a{color:inherit;font-weight:900}
+.fix b{display:block;font-size:19px;margin-bottom:12px}
+.fix .flow{gap:8px}
+.fix .c{min-height:44px;min-width:0;font-size:17px;padding:6px 16px}
+footer{background:var(--g);color:#d6e6db;text-align:center;padding:36px 0 44px;font-size:18px}
+footer b{color:#fff}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <svg class="logo" viewBox="0 0 108 108" role="img" aria-label="라이더 어시스트 아이콘"><rect width="108" height="108" rx="26" fill="#004225"/><g transform="translate(17.82 17.64) scale(0.72)"><g transform="translate(3 -1)"><path fill="#F5A623" d="M12,26H29A3,3 0 0 1 32,29V42A3,3 0 0 1 29,45H12A3,3 0 0 1 9,42V29A3,3 0 0 1 12,26Z"/><path fill="#F3EBD8" d="M12.5,45H28.5A1.5,1.5 0 0 1 30,46.5V47.0A1.5,1.5 0 0 1 28.5,48.5H12.5A1.5,1.5 0 0 1 11,47.0V46.5A1.5,1.5 0 0 1 12.5,45Z"/><path fill="#F3EBD8" d="M14,67 C13,59 17,53 24,52 H49 C51,52 52,53 53,55 L56,63 H61 C62,54 64,44 67,38 C68,35 71,33 74,33 C77,33 79,35 79,38 L81,52 C82,58 80,63 76,65 L70,67 Z"/><path fill="#F3EBD8" d="M28,51 C28,47 31,45 35,45 H47 C49.5,45 50.5,47 49.5,49.5 L48.5,51 Z"/><path fill="none" stroke="#004225" stroke-width="2" d="M27,51.5 H50"/><path fill="none" stroke="#F3EBD8" stroke-width="4.5" stroke-linecap="round" d="M73,34 L71,22"/><path fill="none" stroke="#F3EBD8" stroke-width="4.5" stroke-linecap="round" d="M65,22.5 L77,20.5"/><path fill="none" stroke="#F3EBD8" stroke-width="4.5" stroke-linecap="round" d="M20,48 V53"/><ellipse fill="#F5A623" cx="78" cy="41" rx="2.6" ry="3.6"/><circle cx="27" cy="73" r="10.5" fill="#F3EBD8" stroke="#004225" stroke-width="3"/><circle cx="27" cy="73" r="3.6" fill="#004225"/><circle cx="75" cy="73" r="10.5" fill="#F3EBD8" stroke="#004225" stroke-width="3"/><circle cx="75" cy="73" r="3.6" fill="#004225"/></g></g></svg>
+  <h1>라이더 어시스트<br>설명서</h1>
+  <p class="lead">노란 버튼을 순서대로 누르면 돼요.</p>
+  <a class="get" href="https://github.com/rider-assist/app/releases/latest/download/rider-assist.apk">앱 설치 파일 받기</a>
+</div></header>
+
+<main class="wrap">
+  <section>
+    <h2>처음 설치</h2>
+    <ol><li><div class="flow"><span class="w">맨 위 노란 버튼</span><i aria-hidden="true">↓</i><span class="c">앱 설치 파일 받기</span><i aria-hidden="true">↓</i><span class="w">화면 위에 잠깐 뜨는 창</span><i aria-hidden="true">↓</i><span class="c">열기</span></div><img src="img/dl_open.jpg" alt="다운로드 1개 완료 창, 열기 버튼" width="640" height="200"><p class="tip">이 창은 몇 초 뒤 사라져요.<br>놓쳤다면 다시 받지 말고 <a href="#missed">여기</a>를 보세요.</p></li><li><div class="flow"><span class="c">권한 허용 켜기</span><i aria-hidden="true">↓</i><span class="c">뒤로가기</span></div><img src="img/allow_source.jpg" alt="출처를 알 수 없는 앱 설치 화면, 권한 허용 스위치" width="640" height="394"></li><li><div class="flow"><span class="c">설치</span></div></li><li><div class="flow"><span class="c">앱 검사</span></div><img src="img/pp_scan.jpg" alt="앱 검사 권장됨 창, 앱 검사 버튼" width="640" height="859"></li><li><div class="flow"><span class="c">세부정보 더보기</span><i aria-hidden="true">↓</i><span class="c">무시하고 설치하기</span></div><img src="img/pp_blocked.jpg" alt="유해한 앱 차단됨 창, 무시하고 설치하기 글씨" width="640" height="895"><p class="tip">확인 버튼 말고, 그 위 글씨를 누르세요.<br>구글이 늘 띄우는 경고예요. 안전해요.</p></li></ol>
+  </section>
+  <section>
+    <h2>처음 설정</h2>
+    <ol><li><div class="flow"><span class="w">앱 열기</span><i aria-hidden="true">↓</i><span class="c">앱 사용 중에만 허용</span></div><img src="img/perm_location.jpg" alt="위치 허용 창, 앱 사용 중에만 허용 버튼" width="640" height="766"><p class="tip">"정확한 위치"는 그대로 두세요.</p></li><li><div class="flow"><span class="c">허용</span></div><img src="img/perm_notify.jpg" alt="알림 허용 창, 허용 버튼" width="640" height="372"></li><li><div class="flow"><span class="w">오른쪽 위 ⚙ → 화면 읽기</span><i aria-hidden="true">↓</i><span class="c">켜기</span><i aria-hidden="true">↓</i><span class="c">켜러 가기</span></div><div class="flow" style="margin-top:14px"><i aria-hidden="true">↓</i><span class="c">설치된 앱</span></div><img src="img/acc_list.jpg" alt="접근성 화면, 설치된 앱 표시" width="640" height="626"><div class="flow" style="margin-top:14px"><i aria-hidden="true">↓</i><span class="c">라이더 어시스트 화면 읽기</span></div><img src="img/acc_installed.jpg" alt="설치된 앱 목록, 라이더 어시스트 화면 읽기 표시" width="640" height="149"><div class="flow" style="margin-top:14px"><i aria-hidden="true">↓</i><span class="c">스위치 켜기</span><i aria-hidden="true">↓</i><span class="c">허용</span></div><img src="img/acc_switch.jpg" alt="라이더 어시스트 화면 읽기 스위치 표시" width="640" height="151"><p class="tip">다른 앱 이름도 보일 수 있어요.<br><b>라이더 어시스트</b>만 켜면 돼요.</p></li><li><div class="flow"><span class="w">배터리 제한 없음</span><i aria-hidden="true">↓</i><span class="c">켜기</span><i aria-hidden="true">↓</i><span class="c">허용</span></div></li></ol>
+    <p class="ok">"준비 완료!"가 보이면 끝이에요</p>
+  </section>
+  <section>
+    <h2>업데이트 알림이 오면</h2>
+    <ol><li><div class="flow"><span class="w">알림 누르기</span><i aria-hidden="true">↓</i><span class="c">업데이트</span></div><img src="img/update_offer.jpg" alt="새 버전이 있어요 창, 업데이트 버튼" width="640" height="312"></li><li><div class="flow"><span class="w">처음 한 번만</span><i aria-hidden="true">↓</i><span class="c">설정 열기</span><i aria-hidden="true">↓</i><span class="c">권한 허용 켜기</span><i aria-hidden="true">↓</i><span class="c">뒤로가기</span></div><img src="img/first_allow.jpg" alt="처음 한 번만 허용이 필요해요 창, 설정 열기 버튼" width="640" height="285"></li><li><div class="flow"><span class="w">처음 설치 3·4·5번과 똑같이</span></div></li><li><div class="flow"><span class="c">확인</span></div><img src="img/updated.jpg" alt="업데이트됐어요 창, 확인 버튼" width="640" height="268"><p class="tip">기록은 그대로 남아 있어요.</p></li></ol>
+    <p class="note">운행 중에는 설치되지 않아요.<br>운행을 끝내고 하세요.</p>
+  </section>
+  <section>
+    <h2>이럴 땐</h2>
+    <div class="fix">
+      <div id="missed"><b>[열기]를 놓쳤어요</b><div class="flow"><span class="w">홈 화면</span><i aria-hidden="true">↓</i><span class="c">내 파일</span><i aria-hidden="true">↓</i><span class="c">다운로드</span></div><img src="img/mf_home.jpg" alt="내 파일 앱, 다운로드 표시" width="640" height="313"><p class="tip">"내 파일"이 안 보이면 홈 화면을 위로 쓸어 올려 찾으세요.</p><div class="flow" style="margin-top:14px"><i aria-hidden="true">↓</i><span class="c">rider-assist.apk</span></div><img src="img/mf_list.jpg" alt="다운로드 목록, rider-assist.apk 표시" width="640" height="103"><p class="tip">여러 개 있으면 맨 위 것을 누르세요.</p><div class="flow" style="margin-top:14px"><i aria-hidden="true">↓</i><span class="c">설정</span></div><img src="img/mf_perm.jpg" alt="권한 필요 창, 설정 버튼" width="640" height="404"><div class="flow" style="margin-top:14px"><i aria-hidden="true">↓</i><span class="c">권한 허용 켜기</span><i aria-hidden="true">↓</i><span class="c">뒤로가기</span></div><img src="img/mf_allow.jpg" alt="내 파일 출처를 알 수 없는 앱 설치 화면, 권한 허용 스위치" width="640" height="231"><p class="tip">그다음은 <b>처음 설치 3번</b>부터 똑같이 하면 돼요.</p></div>
+      <div><b>"제한된 설정"이 나와요</b><div class="flow"><span class="w">폰 설정</span><i aria-hidden="true">↓</i><span class="w">애플리케이션</span><i aria-hidden="true">↓</i><span class="w">라이더 어시스트</span><i aria-hidden="true">↓</i><span class="w">오른쪽 위 ⋮</span><i aria-hidden="true">↓</i><span class="c">제한된 설정 허용</span></div></div>
+      <div><b>"보안 위험 자동 차단"이 나와요</b><div class="flow"><span class="w">폰 설정</span><i aria-hidden="true">↓</i><span class="w">보안 및 개인정보 보호</span><i aria-hidden="true">↓</i><span class="w">보안 위험 자동 차단</span><i aria-hidden="true">↓</i><span class="c">끄기</span></div></div>
+      <div><b>콜 음성이 안 나와요</b><div class="flow"><span class="w">앱 ⚙</span><i aria-hidden="true">↓</i><span class="c">남아 있는 켜기 누르기</span></div></div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p><b>그래도 막히면</b><br>화면을 캡처해서 보내 주세요.</p>
+</div></footer>
+</body>
+</html>
