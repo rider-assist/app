@@ -36,7 +36,8 @@ img{display:block;width:100%;max-width:320px;height:auto;margin:22px auto 0;bord
 .ok{margin-top:24px;background:var(--g);color:#fff;border-radius:18px;padding:18px 20px;text-align:center;font-weight:700}
 .note{margin-top:24px;text-align:center;font-size:16px;color:var(--soft)}
 .fix{display:grid;gap:16px}
-.fix div{background:var(--card);border-radius:20px;padding:22px;text-align:center}
+.fix>div{background:var(--card);border-radius:20px;padding:22px;text-align:center;scroll-margin-top:20px}
+.tip a{color:inherit;font-weight:900}
 .fix b{display:block;font-size:19px;margin-bottom:12px}
 .fix .flow{gap:8px}
 .fix .c{min-height:44px;min-width:0;font-size:17px;padding:6px 16px}
@@ -55,7 +56,7 @@ footer b{color:#fff}
 <main class="wrap">
   <section>
     <h2>처음 설치</h2>
-    <ol><li><div class="flow"><span class="w">맨 위 노란 버튼</span><i aria-hidden="true">↓</i><span class="c">앱 설치 파일 받기</span><i aria-hidden="true">↓</i><span class="c">다운로드</span><i aria-hidden="true">↓</i><span class="c">열기</span></div></li><li><div class="flow"><span class="c">권한 허용 켜기</span><i aria-hidden="true">↓</i><span class="c">뒤로가기</span></div><img src="img/allow_source.jpg" alt="출처를 알 수 없는 앱 설치 화면, 권한 허용 스위치" width="640" height="394"></li><li><div class="flow"><span class="c">설치</span></div></li><li><div class="flow"><span class="c">앱 검사</span></div><img src="img/pp_scan.jpg" alt="앱 검사 권장됨 창, 앱 검사 버튼" width="640" height="859"></li><li><div class="flow"><span class="c">세부정보 더보기</span><i aria-hidden="true">↓</i><span class="c">무시하고 설치하기</span></div><img src="img/pp_blocked.jpg" alt="유해한 앱 차단됨 창, 무시하고 설치하기 글씨" width="640" height="895"><p class="tip">확인 버튼 말고, 그 위 글씨를 누르세요.<br>구글이 늘 띄우는 경고예요. 안전해요.</p></li></ol>
+    <ol><li><div class="flow"><span class="w">맨 위 노란 버튼</span><i aria-hidden="true">↓</i><span class="c">앱 설치 파일 받기</span><i aria-hidden="true">↓</i><span class="w">화면 위에 잠깐 뜨는 창</span><i aria-hidden="true">↓</i><span class="c">열기</span></div><img src="img/dl_open.jpg" alt="다운로드 1개 완료 창, 열기 버튼" width="640" height="200"><p class="tip">이 창은 몇 초 뒤 사라져요.<br>놓쳤다면 다시 받지 말고 <a href="#missed">여기</a>를 보세요.</p></li><li><div class="flow"><span class="c">권한 허용 켜기</span><i aria-hidden="true">↓</i><span class="c">뒤로가기</span></div><img src="img/allow_source.jpg" alt="출처를 알 수 없는 앱 설치 화면, 권한 허용 스위치" width="640" height="394"></li><li><div class="flow"><span class="c">설치</span></div></li><li><div class="flow"><span class="c">앱 검사</span></div><img src="img/pp_scan.jpg" alt="앱 검사 권장됨 창, 앱 검사 버튼" width="640" height="859"></li><li><div class="flow"><span class="c">세부정보 더보기</span><i aria-hidden="true">↓</i><span class="c">무시하고 설치하기</span></div><img src="img/pp_blocked.jpg" alt="유해한 앱 차단됨 창, 무시하고 설치하기 글씨" width="640" height="895"><p class="tip">확인 버튼 말고, 그 위 글씨를 누르세요.<br>구글이 늘 띄우는 경고예요. 안전해요.</p></li></ol>
   </section>
   <section>
     <h2>처음 설정</h2>
@@ -70,6 +71,7 @@ footer b{color:#fff}
   <section>
     <h2>이럴 땐</h2>
     <div class="fix">
+      <div id="missed"><b>[열기]를 놓쳤어요</b><div class="flow"><span class="w">홈 화면</span><i aria-hidden="true">↓</i><span class="c">내 파일</span><i aria-hidden="true">↓</i><span class="c">다운로드</span></div><img src="img/mf_home.jpg" alt="내 파일 앱, 다운로드 표시" width="640" height="313"><p class="tip">"내 파일"이 안 보이면 홈 화면을 위로 쓸어 올려 찾으세요.</p><div class="flow" style="margin-top:14px"><i aria-hidden="true">↓</i><span class="c">rider-assist.apk</span></div><img src="img/mf_list.jpg" alt="다운로드 목록, rider-assist.apk 표시" width="640" height="103"><p class="tip">여러 개 있으면 맨 위 것을 누르세요.</p><div class="flow" style="margin-top:14px"><i aria-hidden="true">↓</i><span class="c">설정</span></div><img src="img/mf_perm.jpg" alt="권한 필요 창, 설정 버튼" width="640" height="404"><div class="flow" style="margin-top:14px"><i aria-hidden="true">↓</i><span class="c">권한 허용 켜기</span><i aria-hidden="true">↓</i><span class="c">뒤로가기</span></div><img src="img/mf_allow.jpg" alt="내 파일 출처를 알 수 없는 앱 설치 화면, 권한 허용 스위치" width="640" height="231"><p class="tip">그다음은 <b>처음 설치 3번</b>부터 똑같이 하면 돼요.</p></div>
       <div><b>"제한된 설정"이 나와요</b><div class="flow"><span class="w">폰 설정</span><i aria-hidden="true">↓</i><span class="w">애플리케이션</span><i aria-hidden="true">↓</i><span class="w">라이더 어시스트</span><i aria-hidden="true">↓</i><span class="w">오른쪽 위 ⋮</span><i aria-hidden="true">↓</i><span class="c">제한된 설정 허용</span></div></div>
       <div><b>"보안 위험 자동 차단"이 나와요</b><div class="flow"><span class="w">폰 설정</span><i aria-hidden="true">↓</i><span class="w">보안 및 개인정보 보호</span><i aria-hidden="true">↓</i><span class="w">보안 위험 자동 차단</span><i aria-hidden="true">↓</i><span class="c">끄기</span></div></div>
       <div><b>콜 음성이 안 나와요</b><div class="flow"><span class="w">앱 ⚙</span><i aria-hidden="true">↓</i><span class="c">남아 있는 켜기 누르기</span></div></div>
