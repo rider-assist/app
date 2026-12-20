@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>라이더 어시스트 설명서</title>
+<meta name="claude:search" content="라이더 어시스트 앱을 처음 설치하고 업데이트할 때 나오는 안드로이드 화면마다 무엇을 누르면 되는지 알려 주는 휴대폰용 설명서입니다. 실제 화면 캡처와 큰 글씨 단계 안내, 상황별 빠른 해결 목록과 설치 파일 받기 버튼이 있습니다. 앱 설치 가이드, 사용 매뉴얼.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f7f5,#0c1a13);--card:light-dark(#ffffff,#13261c);--ink:light-dark(#14201a,#eef3ee);--soft:light-dark(#53635a,#b9c7bd);--g:#004225;--y:#F5A623;--line:light-dark(#dde5df,#23382c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+p{margin:0}
+.band{padding:36px 18px}
+.in{max-width:640px;margin:0 auto}
+header{background:var(--g);color:#fff;padding-top:32px;padding-bottom:28px}
+.top{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+.logo{width:72px;height:72px;flex:none;display:block;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
+h1{font-size:clamp(28px,7.5vw,40px);line-height:1.2;margin:0;font-weight:900}
+.lead{font-size:18px;color:#dfeae2;margin:0 0 22px}
+.get{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--y);color:#2b1d00;text-decoration:none;font-weight:900;font-size:20px;min-height:60px;border-radius:16px;padding:12px 18px;text-align:center}
+.get small{display:block;font-weight:400;font-size:14px}
+.getnote{font-size:15px;color:#cfe0d4;margin:10px 2px 22px;text-align:center}
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+nav a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;padding:8px 10px;border-radius:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;text-decoration:none;font-weight:700;font-size:17px;line-height:1.3}
+a:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.calm{background:var(--card);border:2px solid var(--y);border-radius:16px;padding:18px 20px}
+.calm b{color:light-dark(#8a5a00,#ffc65c)}
+section{padding-top:8px}
+h2{font-size:clamp(26px,7vw,34px);line-height:1.25;margin:0 0 6px;font-weight:900;color:light-dark(var(--g),#9fd8b5)}
+.sub{color:var(--soft);margin:0 0 20px}
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:14px}
+ol.steps>li{counter-increment:s;background:var(--card);border-radius:18px;padding:18px 18px 20px;display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:10px;align-items:start;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+ol.steps>li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--g);color:#fff;font-weight:900;font-size:20px;display:grid;place-items:center;grid-column:1;grid-row:1}
+ol.steps>li>*{grid-column:1/-1}
+ol.steps>li>b.do{grid-column:2;grid-row:1;align-self:center;font-size:20px;line-height:1.4}
+.btn,.tog{display:inline-block;font-weight:700;padding:0 9px;border-radius:8px;white-space:nowrap;line-height:1.6;margin:0 1px}
+.btn{background:light-dark(#e3ebfc,#2a3550);color:light-dark(#1c3d8f,#c9d6ff)}
+.tog{background:var(--y);color:#2b1d00}
+.note{font-size:16px;color:var(--soft);background:light-dark(#f4f7f5,#0f2018);border-radius:12px;padding:10px 14px}
+figure{margin:4px 0 0;justify-self:center;width:100%;max-width:360px}
+figure img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
+figcaption{font-size:15px;color:var(--soft);margin-top:8px;text-align:center}
+.done{margin-top:16px;background:var(--g);color:#fff;border-radius:16px;padding:16px 20px;font-weight:700}
+.fix{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.fix li{background:var(--card);border-radius:16px;padding:16px 18px;border-left:6px solid var(--y)}
+.see{font-weight:900;font-size:19px;line-height:1.4}
+.act{margin-top:6px}
+footer{background:var(--g);color:#e2ece5;margin-top:28px}
+footer p+p{margin-top:8px}
+footer b{color:#fff}
+@media(min-width:700px){.band{padding-left:32px;padding-right:32px}}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+  <div class="top">
+    <svg class="logo" viewBox="0 0 108 108" role="img" aria-label="라이더 어시스트 아이콘"><rect width="108" height="108" rx="26" fill="#004225"/><g transform="translate(17.82 17.64) scale(0.72)"><g transform="translate(3 -1)"><path fill="#F5A623" d="M12,26H29A3,3 0 0 1 32,29V42A3,3 0 0 1 29,45H12A3,3 0 0 1 9,42V29A3,3 0 0 1 12,26Z"/><path fill="#F3EBD8" d="M12.5,45H28.5A1.5,1.5 0 0 1 30,46.5V47.0A1.5,1.5 0 0 1 28.5,48.5H12.5A1.5,1.5 0 0 1 11,47.0V46.5A1.5,1.5 0 0 1 12.5,45Z"/><path fill="#F3EBD8" d="M14,67 C13,59 17,53 24,52 H49 C51,52 52,53 53,55 L56,63 H61 C62,54 64,44 67,38 C68,35 71,33 74,33 C77,33 79,35 79,38 L81,52 C82,58 80,63 76,65 L70,67 Z"/><path fill="#F3EBD8" d="M28,51 C28,47 31,45 35,45 H47 C49.5,45 50.5,47 49.5,49.5 L48.5,51 Z"/><path fill="none" stroke="#004225" stroke-width="2" d="M27,51.5 H50"/><path fill="none" stroke="#F3EBD8" stroke-width="4.5" stroke-linecap="round" d="M73,34 L71,22"/><path fill="none" stroke="#F3EBD8" stroke-width="4.5" stroke-linecap="round" d="M65,22.5 L77,20.5"/><path fill="none" stroke="#F3EBD8" stroke-width="4.5" stroke-linecap="round" d="M20,48 V53"/><ellipse fill="#F5A623" cx="78" cy="41" rx="2.6" ry="3.6"/><circle cx="27" cy="73" r="10.5" fill="#F3EBD8" stroke="#004225" stroke-width="3"/><circle cx="27" cy="73" r="3.6" fill="#004225"/><circle cx="75" cy="73" r="10.5" fill="#F3EBD8" stroke="#004225" stroke-width="3"/><circle cx="75" cy="73" r="3.6" fill="#004225"/></g></g></svg>
+    <h1>라이더 어시스트<br>설명서</h1>
+  </div>
+  <p class="lead">설치하거나 업데이트할 때 나오는 화면마다, 무엇을 누르면 되는지 알려 드려요.</p>
+  <a class="get" href="https://github.com/rider-assist/app/releases/latest/download/rider-assist.apk">앱 설치 파일 받기</a>
+  <p class="getnote">이 버튼을 누른 다음, 아래 "처음 설치" 순서대로 하세요.</p>
+  <nav aria-label="바로가기">
+    <a href="#install">처음 설치</a>
+    <a href="#setup">처음 설정</a>
+    <a href="#update">업데이트 알림이 오면</a>
+    <a href="#screens">이런 화면이 나오면</a>
+  </nav>
+</div></header>
+
+<div class="band" style="padding-bottom:4px"><div class="in">
+  <p class="calm"><b>놀라지 마세요.</b> 설치할 때 구글이 "유해한 앱일 수도"라고 경고해요. 플레이스토어 밖에서 받은 앱이 화면 읽기 기능(접근성)을 쓰면 무조건 나오는 경고예요. 이 앱은 쿠팡 화면을 <b>읽기만 하고 아무것도 누르지 않아요.</b></p>
+</div></div>
+
+<section id="install" class="band"><div class="in">
+  <h2>처음 설치</h2>
+  <p class="sub">딱 한 번만 하면 돼요. 5분 정도 걸려요.</p>
+  <ol class="steps">
+    <li><b class="do">맨 위 <span class="tog">앱 설치 파일 받기</span>를 눌러요</b>
+      <p>파일 받기가 시작돼요.</p>
+      <p class="note">"이 파일은 기기를 손상시킬 수 있습니다" 같은 말이 나오면 <span class="btn">다운로드</span> 또는 <span class="btn">무시하고 다운로드</span>를 눌러요.</p></li>
+    <li><b class="do">다 받으면 <span class="btn">열기</span>를 눌러요</b>
+      <p>알림창에서 받은 파일을 눌러도 돼요.</p></li>
+    <li><b class="do">"출처를 알 수 없는 앱 설치"가 나오면 <span class="tog">권한 허용</span>을 켜고 뒤로가기</b>
+      <p>이 화면에는 인터넷 앱이나 카카오톡 이름이 보일 수 있어요. 그대로 켜면 돼요.</p>
+      <figure><img src="img/allow_source.jpg" alt="출처를 알 수 없는 앱 설치 화면. 권한 허용 스위치가 있다" width="640" height="394"><figcaption>오른쪽 스위치를 눌러 켜요</figcaption></figure></li>
+    <li><b class="do"><span class="btn">설치</span>를 눌러요</b></li>
+    <li><b class="do">"앱 검사 권장됨"이 나오면 <span class="btn">앱 검사</span></b>
+      <p>구글이 몇 초 동안 검사해요. 기다리면 돼요.</p>
+      <figure><img src="img/pp_scan.jpg" alt="Google Play 프로텍트 앱 검사 권장됨 창. 앱 검사 버튼과 앱 설치 안함 버튼" width="640" height="859"><figcaption>위쪽 <b>앱 검사</b> 버튼을 눌러요</figcaption></figure></li>
+    <li><b class="do">"유해한 앱 차단됨"이 나오면 <span class="btn">세부정보 더보기</span> → <span class="btn">무시하고 설치하기</span></b>
+      <p><b>확인을 누르면 설치가 취소돼요.</b> 아래쪽 글씨 <b>무시하고 설치하기</b>를 눌러요.</p>
+      <figure><img src="img/pp_blocked.jpg" alt="유해한 앱 차단됨 창을 펼친 모습. 무시하고 설치하기 글씨와 확인 버튼" width="640" height="895"><figcaption>파란 확인 버튼 말고, 그 위의 <b>무시하고 설치하기</b> 글씨</figcaption></figure></li>
+    <li><b class="do"><span class="btn">열기</span>를 누르면 끝</b>
+      <p>바탕화면에 초록색 스쿠터 아이콘이 생겨요.</p></li>
+  </ol>
+</div></section>
+
+<section id="setup" class="band"><div class="in">
+  <h2>처음 설정</h2>
+  <p class="sub">앱을 열고 오른쪽 위 톱니바퀴(설정)를 누르면, 맨 위에 해야 할 것이 나와요. <span class="btn">켜기</span>를 위에서부터 하나씩 누르면 돼요.</p>
+  <ol class="steps">
+    <li><b class="do">접근성 (쿠팡 화면 읽기)</b>
+      <p><span class="btn">켜기</span> → <b>설치된 앱</b> → <b>라이더 어시스트</b> → 스위치 켜기 → <span class="btn">허용</span></p>
+      <p class="note">"제한된 설정" 창이 나오면 아래 <a href="#screens">이런 화면이 나오면</a>을 보세요.</p></li>
+    <li><b class="do">위치</b>
+      <p><b>항상 허용</b>을 골라요. 운행 기록과 단속카메라 안내에 필요해요.</p></li>
+    <li><b class="do">알림</b>
+      <p><span class="btn">허용</span>을 눌러요. 업데이트 소식도 알림으로 와요.</p></li>
+    <li><b class="do">배터리</b>
+      <p><span class="btn">허용</span>을 눌러요. 그래야 앱이 꺼지지 않고 계속 기록해요.</p></li>
+  </ol>
+  <p class="done">설정 화면 맨 위에 <b>"준비 완료!"</b>가 나오면 끝이에요. 쿠팡을 켜고 평소처럼 일하시면 돼요.</p>
+</div></section>
+
+<section id="update" class="band"><div class="in">
+  <h2>업데이트 알림이 오면</h2>
+  <p class="sub">가끔만 와요. 단속카메라 목록은 알아서 바뀌니까 아무것도 안 해도 돼요.</p>
+  <ol class="steps">
+    <li><b class="do">"업데이트 준비됐어요" 알림을 눌러요</b>
+      <p>파일은 와이파이에서 미리 받아 둬서 데이터가 거의 안 들어요.</p>
+      <p class="note">운행 중에는 설치하지 않아요. "운행을 종료하면 설치할 수 있어요"가 나오면 운행을 끝내고 다시 눌러요.</p></li>
+    <li><b class="do"><span class="btn">업데이트</span>를 눌러요</b>
+      <figure><img src="img/update_offer.jpg" alt="새 버전이 있어요 창. 나중에 버튼과 업데이트 버튼" width="640" height="312"><figcaption>오른쪽 아래 <b>업데이트</b> (버전 숫자는 그때마다 달라요)</figcaption></figure></li>
+    <li><b class="do">처음 한 번만: <span class="btn">설정 열기</span> → <span class="tog">권한 허용</span> 켜기 → 뒤로가기</b>
+      <figure><img src="img/first_allow.jpg" alt="처음 한 번만 허용이 필요해요 창. 취소와 설정 열기 버튼" width="640" height="285"><figcaption>뒤로 돌아오면 알아서 이어서 설치해요. 다음부터는 안 물어봐요</figcaption></figure></li>
+    <li><b class="do"><span class="btn">업데이트</span>나 <span class="btn">설치</span>가 나오면 눌러요</b></li>
+    <li><b class="do">구글 경고 두 개는 처음 설치 때와 똑같이</b>
+      <p>"앱 검사 권장됨" → <span class="btn">앱 검사</span><br>"유해한 앱 차단됨" → <span class="btn">세부정보 더보기</span> → <span class="btn">무시하고 설치하기</span></p>
+      <p class="note">그림은 위 <a href="#install">처음 설치</a> 5번, 6번에 있어요.</p></li>
+    <li><b class="do">"업데이트됐어요"가 나오면 <span class="btn">확인</span></b>
+      <figure><img src="img/updated.jpg" alt="버전으로 업데이트됐어요 창과 확인 버튼" width="640" height="268"><figcaption>운행·수입 기록은 그대로 남아 있어요</figcaption></figure></li>
+  </ol>
+</div></section>
+
+<section id="screens" class="band"><div class="in">
+  <h2>이런 화면이 나오면</h2>
+  <p class="sub">화면에 보이는 제목을 찾아서 그대로 하면 돼요.</p>
+  <ul class="fix">
+    <li><div class="see">앱 검사 권장됨</div><div class="act"><span class="btn">앱 검사</span>를 누르고 기다려요.</div></li>
+    <li><div class="see">유해한 앱 차단됨</div><div class="act"><span class="btn">세부정보 더보기</span>를 누르고 <span class="btn">무시하고 설치하기</span>. 확인을 누르면 취소돼요.</div></li>
+    <li><div class="see">출처를 알 수 없는 앱 설치</div><div class="act"><span class="tog">권한 허용</span>을 켜고 뒤로가기.</div></li>
+    <li><div class="see">제한된 설정 · 보안을 위해 이 설정은 사용할 수 없어요</div><div class="act">폰 <b>설정</b> → <b>애플리케이션</b> → <b>라이더 어시스트</b> → 오른쪽 위 <b>⋮</b> → <b>제한된 설정 허용</b>. 그다음 접근성을 다시 켜요.</div></li>
+    <li><div class="see">보안 위험 자동 차단 때문에 설치할 수 없어요</div><div class="act">폰 <b>설정</b> → <b>보안 및 개인정보 보호</b> → <b>보안 위험 자동 차단</b>을 끄고 다시 설치해요. 업데이트 때도 같은 화면이 나오면 똑같이 해요.</div></li>
+    <li><div class="see">운행을 종료하면 설치할 수 있어요</div><div class="act">운행 중이라 미룬 거예요. 운행을 끝내고 알림을 다시 눌러요.</div></li>
+    <li><div class="see">콜이 와도 음성이 안 나와요</div><div class="act">앱 설정 화면 맨 위에서 <b>접근성</b>이 "켜짐"인지 봐요. 꺼져 있으면 <span class="btn">켜기</span>.</div></li>
+  </ul>
+</div></section>
+
+<footer class="band"><div class="in">
+  <p><b>그래도 모르겠으면</b> 지금 화면을 캡처해서 앱을 보내 준 사람에게 보내 주세요.</p>
+  <p>캡처: 전원 버튼과 소리 줄이기 버튼을 같이 짧게 누르면 돼요.</p>
+</div></footer>
+</body>
+</html>
